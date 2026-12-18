@@ -2,7 +2,7 @@
 
 # JESUS PINAR
 
-### Senior Full Stack Developer
+### Full Stack Developer
 
 `Java` · `Spring Boot` · `Angular` · `React`
 
